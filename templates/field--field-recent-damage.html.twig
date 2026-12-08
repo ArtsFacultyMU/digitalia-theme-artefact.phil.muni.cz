@@ -74,9 +74,9 @@
       <div{{ item.attributes.addClass('field__item') }}>{{ item.content }}</div>
       #}
       {% if 'yes' in item.content %}
-        <div>✅</div>
-      {% elseif 'no' in item.content %}
         <div>❌</div>
+      {% elseif 'no' in item.content %}
+        <div>✅</div>
       {% else %}
         <div class="test">{{ item.content }}</div>
       {% endif %}

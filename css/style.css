@@ -288,6 +288,11 @@ div.about-authors
   grid-column-end: 4;
 }
 
+#views-exposed-form-a3d-nef-search-index-search-nef .form--inline > div.form-item:nth-last-child(3)
+{
+  grid-column-start: 1;
+}
+
 #views-exposed-form-a3d-arf-search-index-arf-search .form--inline > div.form-item:nth-child(11)
 {
   grid-column-end: 2;
